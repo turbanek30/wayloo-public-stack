@@ -1,0 +1,1 @@
+../../LooCationLiveActivity/LooCationLiveActivityWidget.swift

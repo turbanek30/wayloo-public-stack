@@ -1,0 +1,102 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "nav_arrive" : {
+      "comment" : "Header of the navigation Live Activity once the walker is at the toilet (Lock Screen card and Dynamic Island). Same words as the app's nav_arrive; the widget has its own catalog.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jsi na místě"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You have arrived"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Você chegou"
+          }
+        }
+      }
+    },
+    "a11y_live_label" : {
+      "comment" : "VoiceOver name of the navigation Live Activity. %@ is the destination's name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigace k cíli: %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigating to %@"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegando para %@"
+          }
+        }
+      }
+    },
+    "nav_live_stale" : {
+      "comment" : "Live Activity instruction line shown when iOS marks the activity stale (the app has not updated it, so the distance may be old). Does not name the app: with the toilet name hidden on the Lock Screen, 'Loo' would give the destination away.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otevři aplikaci pro aktualizaci"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open the app to update"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abra o app para atualizar"
+          }
+        }
+      }
+    },
+    "nav_live_title" : {
+      "comment" : "Header of the navigation Live Activity on the Lock Screen.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigace"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigating"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegando"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

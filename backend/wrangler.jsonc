@@ -1,0 +1,138 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "urinomapa-backend",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-02-19",
+	// Invocation logs keep every request URL and its headers for days. Map and search
+	// URLs carry the user's position and the My Needs filter flags, so only explicit
+	// console.* output is kept.
+	"observability": {
+		"enabled": true,
+		"logs": {
+			"invocation_logs": false
+		}
+	},
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "urinomapa-db",
+			"database_id": "3888293e-5045-4f02-ade4-4eb892847623"
+		}
+	],
+	"vars": {
+		// JWT_SECRET, ADMIN_SECRET, SEED_SECRET, GEMINI_API_KEY,
+		// GOOGLE_CLIENT_ID (iOS OAuth client ID),
+		// GOOGLE_CLIENT_ID_ANDROID (Web OAuth client ID used by Android Credential Manager)
+		// must be set via `wrangler secret put <NAME>`
+	},
+	"unsafe": {
+		"bindings": [
+			{
+				"name": "AUTH_RATE_LIMITER",
+				"type": "ratelimit",
+				"namespace_id": "1001",
+				"simple": { "limit": 10, "period": 60 }
+			},
+			{
+				"name": "WRITE_RATE_LIMITER",
+				"type": "ratelimit",
+				"namespace_id": "1002",
+				"simple": { "limit": 30, "period": 60 }
+			},
+			{
+				"name": "ADMIN_RATE_LIMITER",
+				"type": "ratelimit",
+				"namespace_id": "1003",
+				"simple": { "limit": 60, "period": 60 }
+			},
+			{
+				// Public GETs, counted only when a request would reach D1 (cache miss or an
+				// uncacheable route). Generous because carrier NAT puts many phones on one IP.
+				"name": "READ_RATE_LIMITER",
+				"type": "ratelimit",
+				"namespace_id": "1004",
+				"simple": { "limit": 120, "period": 60 }
+			},
+			{
+				// /rest/v1/places (map layer tiles, place detail), counted on a cache miss only.
+				// Its own bucket so a pan's tile burst cannot drain READ_RATE_LIMITER.
+				"name": "PLACES_RATE_LIMITER",
+				"type": "ratelimit",
+				"namespace_id": "1005",
+				"simple": { "limit": 600, "period": 60 }
+			}
+		]
+	},
+	"triggers": {
+		// The unreviewed importer generated guessed venue categories, brand pins
+		// without WC evidence and literal three-star ratings. Use the reviewed
+		// scripts/toilet-import batches until a source-backed importer replaces it.
+		"crons": []
+	},
+	"env": {
+		"staging": {
+			"name": "urinomapa-backend-staging",
+			"observability": {
+				"enabled": true,
+				"logs": {
+					"invocation_logs": false
+				}
+			},
+			"d1_databases": [
+				{
+					"binding": "DB",
+					"database_name": "urinomapa-db-staging",
+					"database_id": "bd9f7ab9-7cbb-45bd-9931-b43e4a8bffde"
+				}
+			],
+			"vars": {
+				// Same secrets as production must be set per-env via `wrangler secret put`
+			},
+			"unsafe": {
+				"bindings": [
+					{
+						"name": "AUTH_RATE_LIMITER",
+						"type": "ratelimit",
+						"namespace_id": "2001",
+						"simple": { "limit": 10, "period": 60 }
+					},
+					{
+						"name": "WRITE_RATE_LIMITER",
+						"type": "ratelimit",
+						"namespace_id": "2002",
+						"simple": { "limit": 30, "period": 60 }
+					},
+					{
+						"name": "ADMIN_RATE_LIMITER",
+						"type": "ratelimit",
+						"namespace_id": "2003",
+						"simple": { "limit": 60, "period": 60 }
+					},
+					{
+						// Public GETs, counted only when a request would reach D1 (cache miss or an
+						// uncacheable route). Generous because carrier NAT puts many phones on one IP.
+						"name": "READ_RATE_LIMITER",
+						"type": "ratelimit",
+						"namespace_id": "2004",
+						"simple": { "limit": 120, "period": 60 }
+					},
+					{
+						// /rest/v1/places (map layer tiles, place detail), counted on a cache miss only.
+						// Its own bucket so a pan's tile burst cannot drain READ_RATE_LIMITER.
+						"name": "PLACES_RATE_LIMITER",
+						"type": "ratelimit",
+						"namespace_id": "2005",
+						"simple": { "limit": 600, "period": 60 }
+					}
+				]
+			}
+		}
+	}
+}

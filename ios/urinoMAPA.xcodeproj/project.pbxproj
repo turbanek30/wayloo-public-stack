@@ -1,0 +1,879 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		231A874E2F7C3ADE00C20779 /* TelemetryDeck in Frameworks */ = {isa = PBXBuildFile; productRef = 231A874D2F7C3ADE00C20779 /* TelemetryDeck */; };
+		2366D86A2F7064490084525E /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 2366D8692F7064490084525E /* GoogleSignIn */; };
+		2366D86C2F70644E0084525E /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 2366D86B2F70644E0084525E /* GoogleSignInSwift */; };
+		236C0B712F728B9600B415A2 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 236C0B702F728B9500B415A2 /* WidgetKit.framework */; };
+		236C0B732F728B9600B415A2 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 236C0B722F728B9600B415A2 /* SwiftUI.framework */; };
+		236C0B842F728B9800B415A2 /* LooCationLiveActivityExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 236C0B6F2F728B9500B415A2 /* LooCationLiveActivityExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		23E825042F71384E006C87CF /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 23E825032F71384E006C87CF /* RevenueCat */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		236C0B822F728B9800B415A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 239BFD582EC5206A00B7A36E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 236C0B6E2F728B9500B415A2;
+			remoteInfo = LooCationLiveActivityExtension;
+		};
+		239BFD6E2EC5206C00B7A36E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 239BFD582EC5206A00B7A36E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 239BFD5F2EC5206A00B7A36E;
+			remoteInfo = urinoMAPA;
+		};
+		239BFD782EC5206C00B7A36E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 239BFD582EC5206A00B7A36E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 239BFD5F2EC5206A00B7A36E;
+			remoteInfo = urinoMAPA;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		236C0B852F728B9800B415A2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				236C0B842F728B9800B415A2 /* LooCationLiveActivityExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		236C0B6F2F728B9500B415A2 /* LooCationLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LooCationLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		236C0B702F728B9500B415A2 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		236C0B722F728B9600B415A2 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		239BFD602EC5206A00B7A36E /* LooCation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LooCation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		239BFD6D2EC5206C00B7A36E /* urinoMAPATests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = urinoMAPATests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		239BFD772EC5206C00B7A36E /* urinoMAPAUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = urinoMAPAUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2366D9082F706D5C0084525E /* Exceptions for "urinoMAPA" folder in "urinoMAPA" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 239BFD5F2EC5206A00B7A36E /* urinoMAPA */;
+		};
+		236C0B892F728B9800B415A2 /* Exceptions for "LooCationLiveActivity" folder in "LooCationLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 236C0B6E2F728B9500B415A2 /* LooCationLiveActivityExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		236C0B742F728B9600B415A2 /* LooCationLiveActivity */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				236C0B892F728B9800B415A2 /* Exceptions for "LooCationLiveActivity" folder in "LooCationLiveActivityExtension" target */,
+			);
+			path = LooCationLiveActivity;
+			sourceTree = "<group>";
+		};
+		239BFD622EC5206A00B7A36E /* urinoMAPA */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2366D9082F706D5C0084525E /* Exceptions for "urinoMAPA" folder in "urinoMAPA" target */,
+			);
+			path = urinoMAPA;
+			sourceTree = "<group>";
+		};
+		239BFD702EC5206C00B7A36E /* urinoMAPATests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = urinoMAPATests;
+			sourceTree = "<group>";
+		};
+		239BFD7A2EC5206C00B7A36E /* urinoMAPAUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = urinoMAPAUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		236C0B6C2F728B9500B415A2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				236C0B732F728B9600B415A2 /* SwiftUI.framework in Frameworks */,
+				236C0B712F728B9600B415A2 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD5D2EC5206A00B7A36E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23E825042F71384E006C87CF /* RevenueCat in Frameworks */,
+				2366D86A2F7064490084525E /* GoogleSignIn in Frameworks */,
+				2366D86C2F70644E0084525E /* GoogleSignInSwift in Frameworks */,
+				231A874E2F7C3ADE00C20779 /* TelemetryDeck in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD6A2EC5206C00B7A36E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD742EC5206C00B7A36E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2366D8682F7064490084525E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				236C0B702F728B9500B415A2 /* WidgetKit.framework */,
+				236C0B722F728B9600B415A2 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		239BFD572EC5206A00B7A36E = {
+			isa = PBXGroup;
+			children = (
+				239BFD622EC5206A00B7A36E /* urinoMAPA */,
+				239BFD702EC5206C00B7A36E /* urinoMAPATests */,
+				239BFD7A2EC5206C00B7A36E /* urinoMAPAUITests */,
+				236C0B742F728B9600B415A2 /* LooCationLiveActivity */,
+				2366D8682F7064490084525E /* Frameworks */,
+				239BFD612EC5206A00B7A36E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		239BFD612EC5206A00B7A36E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				239BFD602EC5206A00B7A36E /* LooCation.app */,
+				239BFD6D2EC5206C00B7A36E /* urinoMAPATests.xctest */,
+				239BFD772EC5206C00B7A36E /* urinoMAPAUITests.xctest */,
+				236C0B6F2F728B9500B415A2 /* LooCationLiveActivityExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		236C0B6E2F728B9500B415A2 /* LooCationLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 236C0B882F728B9800B415A2 /* Build configuration list for PBXNativeTarget "LooCationLiveActivityExtension" */;
+			buildPhases = (
+				236C0B6B2F728B9500B415A2 /* Sources */,
+				236C0B6C2F728B9500B415A2 /* Frameworks */,
+				236C0B6D2F728B9500B415A2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				236C0B742F728B9600B415A2 /* LooCationLiveActivity */,
+			);
+			name = LooCationLiveActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = LooCationLiveActivityExtension;
+			productReference = 236C0B6F2F728B9500B415A2 /* LooCationLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		239BFD5F2EC5206A00B7A36E /* urinoMAPA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 239BFD812EC5206C00B7A36E /* Build configuration list for PBXNativeTarget "urinoMAPA" */;
+			buildPhases = (
+				239BFD5C2EC5206A00B7A36E /* Sources */,
+				239BFD5D2EC5206A00B7A36E /* Frameworks */,
+				239BFD5E2EC5206A00B7A36E /* Resources */,
+				236C0B852F728B9800B415A2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				236C0B832F728B9800B415A2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				239BFD622EC5206A00B7A36E /* urinoMAPA */,
+			);
+			name = urinoMAPA;
+			productName = urinoMAPA;
+			productReference = 239BFD602EC5206A00B7A36E /* LooCation.app */;
+			productType = "com.apple.product-type.application";
+		};
+		239BFD6C2EC5206C00B7A36E /* urinoMAPATests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 239BFD842EC5206C00B7A36E /* Build configuration list for PBXNativeTarget "urinoMAPATests" */;
+			buildPhases = (
+				239BFD692EC5206C00B7A36E /* Sources */,
+				239BFD6A2EC5206C00B7A36E /* Frameworks */,
+				239BFD6B2EC5206C00B7A36E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				239BFD6F2EC5206C00B7A36E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				239BFD702EC5206C00B7A36E /* urinoMAPATests */,
+			);
+			name = urinoMAPATests;
+			productName = urinoMAPATests;
+			productReference = 239BFD6D2EC5206C00B7A36E /* urinoMAPATests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		239BFD762EC5206C00B7A36E /* urinoMAPAUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 239BFD872EC5206C00B7A36E /* Build configuration list for PBXNativeTarget "urinoMAPAUITests" */;
+			buildPhases = (
+				239BFD732EC5206C00B7A36E /* Sources */,
+				239BFD742EC5206C00B7A36E /* Frameworks */,
+				239BFD752EC5206C00B7A36E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				239BFD792EC5206C00B7A36E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				239BFD7A2EC5206C00B7A36E /* urinoMAPAUITests */,
+			);
+			name = urinoMAPAUITests;
+			productName = urinoMAPAUITests;
+			productReference = 239BFD772EC5206C00B7A36E /* urinoMAPAUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		239BFD582EC5206A00B7A36E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					236C0B6E2F728B9500B415A2 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					239BFD5F2EC5206A00B7A36E = {
+						CreatedOnToolsVersion = 26.3;
+						SystemCapabilities = {
+							com.apple.BackgroundModes = {
+								enabled = 1;
+							};
+							com.apple.SignInWithApple = {
+								enabled = 1;
+							};
+						};
+					};
+					239BFD6C2EC5206C00B7A36E = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 239BFD5F2EC5206A00B7A36E;
+					};
+					239BFD762EC5206C00B7A36E = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 239BFD5F2EC5206A00B7A36E;
+					};
+				};
+			};
+			buildConfigurationList = 239BFD5B2EC5206A00B7A36E /* Build configuration list for PBXProject "urinoMAPA" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				cs,
+			);
+			mainGroup = 239BFD572EC5206A00B7A36E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2366D8672F7062B70084525E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				23E825022F71384E006C87CF /* XCRemoteSwiftPackageReference "purchases-ios" */,
+				231A874C2F7C3ADE00C20779 /* XCRemoteSwiftPackageReference "SwiftSDK" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 239BFD612EC5206A00B7A36E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				239BFD5F2EC5206A00B7A36E /* urinoMAPA */,
+				239BFD6C2EC5206C00B7A36E /* urinoMAPATests */,
+				239BFD762EC5206C00B7A36E /* urinoMAPAUITests */,
+				236C0B6E2F728B9500B415A2 /* LooCationLiveActivityExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		236C0B6D2F728B9500B415A2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD5E2EC5206A00B7A36E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD6B2EC5206C00B7A36E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD752EC5206C00B7A36E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		236C0B6B2F728B9500B415A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD5C2EC5206A00B7A36E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD692EC5206C00B7A36E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		239BFD732EC5206C00B7A36E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		236C0B832F728B9800B415A2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 236C0B6E2F728B9500B415A2 /* LooCationLiveActivityExtension */;
+			targetProxy = 236C0B822F728B9800B415A2 /* PBXContainerItemProxy */;
+		};
+		239BFD6F2EC5206C00B7A36E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 239BFD5F2EC5206A00B7A36E /* urinoMAPA */;
+			targetProxy = 239BFD6E2EC5206C00B7A36E /* PBXContainerItemProxy */;
+		};
+		239BFD792EC5206C00B7A36E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 239BFD5F2EC5206A00B7A36E /* urinoMAPA */;
+			targetProxy = 239BFD782EC5206C00B7A36E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		236C0B862F728B9800B415A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A37M477FL4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LooCationLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LooCationLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		236C0B872F728B9800B415A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = A37M477FL4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LooCationLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LooCationLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app.liveactivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				STRIP_STYLE = "non-global";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		239BFD7F2EC5206C00B7A36E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		239BFD802EC5206C00B7A36E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = "non-global";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		239BFD822EC5206C00B7A36E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = urinoMAPA/Configuration/urinoMAPA.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A37M477FL4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = urinoMAPA/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WayLoo;
+				INFOPLIST_KEY_CFBundleName = WayLoo;
+				INFOPLIST_KEY_GIDClientID = "203391206221-rccgtu1f06uafp7atiluaf30lrslc3nh.apps.googleusercontent.com";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_LSApplicationQueriesSchemes = comgooglemaps;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "While you navigate, your location keeps the distance on your Lock Screen up to date.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location shows where you are on the map, finds the nearest toilet and guides you there.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = location;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app;
+				PRODUCT_NAME = LooCation;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		239BFD832EC5206C00B7A36E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = urinoMAPA/Configuration/urinoMAPA.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = A37M477FL4;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = urinoMAPA/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = WayLoo;
+				INFOPLIST_KEY_CFBundleName = WayLoo;
+				INFOPLIST_KEY_GIDClientID = "203391206221-rccgtu1f06uafp7atiluaf30lrslc3nh.apps.googleusercontent.com";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_LSApplicationQueriesSchemes = comgooglemaps;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "While you navigate, your location keeps the distance on your Lock Screen up to date.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location shows where you are on the map, finds the nearest toilet and guides you there.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIBackgroundModes = location;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app;
+				PRODUCT_NAME = LooCation;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = "non-global";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		239BFD852EC5206C00B7A36E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LooCation.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LooCation";
+			};
+			name = Debug;
+		};
+		239BFD862EC5206C00B7A36E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app.Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LooCation.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LooCation";
+			};
+			name = Release;
+		};
+		239BFD882EC5206C00B7A36E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = urinoMAPA;
+			};
+			name = Debug;
+		};
+		239BFD892EC5206C00B7A36E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tadeas.urinomapa.app.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = urinoMAPA;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		236C0B882F728B9800B415A2 /* Build configuration list for PBXNativeTarget "LooCationLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				236C0B862F728B9800B415A2 /* Debug */,
+				236C0B872F728B9800B415A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		239BFD5B2EC5206A00B7A36E /* Build configuration list for PBXProject "urinoMAPA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				239BFD7F2EC5206C00B7A36E /* Debug */,
+				239BFD802EC5206C00B7A36E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		239BFD812EC5206C00B7A36E /* Build configuration list for PBXNativeTarget "urinoMAPA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				239BFD822EC5206C00B7A36E /* Debug */,
+				239BFD832EC5206C00B7A36E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		239BFD842EC5206C00B7A36E /* Build configuration list for PBXNativeTarget "urinoMAPATests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				239BFD852EC5206C00B7A36E /* Debug */,
+				239BFD862EC5206C00B7A36E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		239BFD872EC5206C00B7A36E /* Build configuration list for PBXNativeTarget "urinoMAPAUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				239BFD882EC5206C00B7A36E /* Debug */,
+				239BFD892EC5206C00B7A36E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		231A874C2F7C3ADE00C20779 /* XCRemoteSwiftPackageReference "SwiftSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/TelemetryDeck/SwiftSDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.12.0;
+			};
+		};
+		2366D8672F7062B70084525E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+		23E825022F71384E006C87CF /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.89.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		231A874D2F7C3ADE00C20779 /* TelemetryDeck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 231A874C2F7C3ADE00C20779 /* XCRemoteSwiftPackageReference "SwiftSDK" */;
+			productName = TelemetryDeck;
+		};
+		2366D8692F7064490084525E /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2366D8672F7062B70084525E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		2366D86B2F70644E0084525E /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2366D8672F7062B70084525E /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		23E825032F71384E006C87CF /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 23E825022F71384E006C87CF /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 239BFD582EC5206A00B7A36E /* Project object */;
+}

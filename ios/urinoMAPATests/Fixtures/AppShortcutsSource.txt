@@ -1,0 +1,1 @@
+../../urinoMAPA/App/AppShortcuts.swift

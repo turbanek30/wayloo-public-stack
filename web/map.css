@@ -1,0 +1,51 @@
+/* ==========================================================================
+   WayLoo "Oura Warm" - web map preview (/map)
+   Warm canvas, Instrument Serif headline, Hanken Grotesk body. The map itself keeps its
+   full-height layout: .map-container is the positioned box, #map fills it for Leaflet.
+   Tokens, header, footer and consent banner come from site.css.
+   ========================================================================== */
+
+.map-page { min-height: 100vh; display: flex; flex-direction: column; background: var(--canvas) linear-gradient(180deg, var(--canvas-wash) 0, var(--canvas) 560px) no-repeat; }
+.map-main { flex: 1; width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 24px var(--gutter) clamp(48px, 6vw, 80px); }
+.map-back { margin: 0 0 8px; }
+.nav-back { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--ink-700); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+.nav-back:hover { color: var(--ink-900); text-decoration: underline; text-underline-offset: 4px; }
+.map-hero { max-width: 760px; margin: 0 auto clamp(28px, 4vw, 48px); text-align: center; }
+.hero-eyebrow { display: inline-flex; align-items: center; margin: 0 0 20px; padding: 8px 14px; border-radius: var(--r-pill); background: var(--teal-100); color: var(--teal-700); font: 600 .75rem/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; }
+.hero-title { margin: 0 0 20px; font-family: var(--font-display); font-size: clamp(2.75rem, 1.5rem + 4.8vw, 5rem); font-weight: 400; line-height: .98; letter-spacing: -.025em; color: var(--ink-900); }
+.hero-title .accent { font-style: italic; color: var(--teal-700); }
+.hero-sub { max-width: 34em; margin: 0 auto; color: var(--ink-700); font-size: clamp(1.0625rem, 1rem + .4vw, 1.25rem); line-height: 1.55; text-wrap: pretty; }
+.map-hero .store-links { justify-content: center; margin-top: 28px; }
+.map-hero .coffee-link { margin-top: 12px; }
+
+.map-container { position: relative; min-height: 500px; height: 60vh; overflow: hidden; border-radius: var(--r-lg); background: var(--card); box-shadow: 0 0 0 1px var(--hairline), 0 30px 70px -36px rgba(20, 32, 30, .4); }
+#map { position: absolute; inset: 0; z-index: 1; font-family: var(--font-body); }
+/* The map is a keyboard stop (tabindex 0) that fills .map-container exactly. Its own outline is
+   clipped by the container's overflow:hidden when drawn outside, and hidden under Leaflet's panes
+   when drawn inside, so the ring goes on the container instead, just outside its rounded edge
+   (it follows the radius; the page gutter leaves room for it). */
+.map-container:has(#map:focus-visible) { outline: 3px solid var(--ink-900); outline-offset: 4px; }
+
+/* Leaflet, harmonised. The stock marker is tinted from Leaflet blue to the site teal; clusters are
+   teal badges that carry their count. */
+.leaflet-marker-icon:not(.map-cluster) { filter: hue-rotate(-40deg) saturate(.85) brightness(1.1); }
+.map-cluster { display: grid; place-items: center; border: 2px solid var(--canvas); border-radius: 50%; background: var(--teal-500); box-shadow: 0 0 0 5px rgba(43, 181, 166, .28), 0 8px 18px -6px rgba(12, 26, 36, .55); color: var(--teal-ink); font: 700 .8125rem/1 var(--font-body); font-variant-numeric: lining-nums tabular-nums; cursor: pointer; }
+.map-cluster:hover { background: #4DC6B8; }
+.map-cluster:focus-visible { outline: 3px solid var(--ink-900); outline-offset: 3px; }
+.leaflet-container { font-family: var(--font-body); }
+.leaflet-popup-content-wrapper { border-radius: var(--r-sm); color: var(--ink-900); font-family: var(--font-body); box-shadow: 0 14px 36px -14px rgba(20, 32, 30, .5); }
+.leaflet-popup-content a { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal-700); font-weight: 600; }
+#map .leaflet-control-zoom a { width: 44px; height: 44px; line-height: 44px; }
+#map .leaflet-popup-close-button { width: 44px; height: 44px; line-height: 44px; }
+#map .leaflet-popup-content { margin-right: 40px; }
+/* .map-container clips to a 32px corner (20px on phones), which cut the end of the required
+   "OpenStreetMap contributors" credit. Inset the control so the whole line sits inside the curve. */
+#map .leaflet-control-attribution { margin: 0 16px 12px 0; padding: 2px 8px; border-radius: 8px; }
+#map .leaflet-control-attribution a { color: var(--teal-700); }
+
+@media (max-width: 640px) {
+  .map-main { padding: 12px max(16px, env(safe-area-inset-right)) 40px max(16px, env(safe-area-inset-left)); }
+  .map-hero { margin-bottom: 24px; }
+  .hero-sub { font-size: 1rem; }
+  .map-container { min-height: 360px; height: clamp(360px, 55svh, 520px); border-radius: var(--r-md); }
+}

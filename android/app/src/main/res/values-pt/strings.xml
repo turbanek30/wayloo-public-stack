@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_opening_hours">Horário de funcionamento</string>
+    <string name="app_name">WayLoo</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Mapa</string>
+    <string name="nav_search">Pesquisar</string>
+    <string name="nav_add">Adicionar</string>
+
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_settings">Configurações</string>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_done">Pronto</string>
+    <string name="settings_account">Conta</string>
+    <string name="settings_signed_in_as">Sessão iniciada como</string>
+    <string name="settings_sign_out">Sair</string>
+    <string name="settings_display_name">Nome de exibição</string>
+    <string name="settings_enter_name">Digite o nome</string>
+    <string name="settings_save">Salvar</string>
+    <string name="settings_privacy">Privacidade</string>
+    <string name="settings_show_name">Mostrar meu nome</string>
+    <string name="settings_show_name_desc">Novas contribuições incluirão seu nome.</string>
+    <string name="settings_system">Sistema</string>
+    <string name="settings_refresh_map">Atualizar Mapa</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_language_system">Sistema</string>
+    <string name="settings_legal">Informações Legais</string>
+    <string name="settings_privacy_policy">Política de Privacidade</string>
+    <string name="settings_terms">Termos de Serviço</string>
+    <string name="settings_danger">Zona de Perigo</string>
+    <string name="settings_delete_account">Excluir Conta</string>
+    <string name="settings_delete_confirm_title">Excluir Conta?</string>
+    <string name="settings_delete_confirm_desc">Tem certeza? Isso não pode ser desfeito.</string>
+    <string name="settings_delete_button">Excluir para Sempre</string>
+    <string name="settings_cancel">Cancelar</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Pesquisar por nome ou nota…</string>
+    <string name="search_address_placeholder">Pesquisar endereço…</string>
+    <string name="address_search_not_found">Nenhum endereço encontrado. Tente uma busca mais específica.</string>
+    <string name="address_search_failed">A busca de endereços está temporariamente indisponível. Coloque o pino diretamente no mapa.</string>
+    <string name="search_no_results">Nenhum resultado encontrado para \"%1$s\"</string>
+    <string name="search_filter_free">Grátis</string>
+    <string name="search_away">a %1$s de distância</string>
+    <string name="detail_walk_minutes">%1$d min a pé</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Meu Perfil</string>
+    <string name="profile_stat_toilets">Toaletes</string>
+    <string name="profile_stat_reviews">Avaliações</string>
+    <string name="profile_recent_contributions">CONTRIBUIÇÕES RECENTES</string>
+    <string name="profile_no_contributions">Nenhuma contribuição ainda.\nComece a mapear banheiros!</string>
+    <string name="profile_delete_title">Excluir Toalete</string>
+    <string name="profile_delete_confirm">Tem certeza que deseja excluir \"%1$s\"? Esta ação não pode ser desfeita.</string>
+
+
+    <!-- Toilet Detail -->
+    <string name="detail_reviews_header">Avaliações</string>
+    <string name="detail_no_reviews">Nenhuma avaliação ainda. Seja o primeiro a avaliar!</string>
+    <string name="detail_open">Aberto</string>
+    <string name="detail_closed">Fechado</string>
+    <string name="detail_hours_unknown">Horário desconhecido</string>
+    <string name="detail_verified_badge">%1$s× verificado</string>
+    <string name="detail_by_author">por %1$s</string>
+    <string name="detail_note">Nota</string>
+    <string name="detail_anonymous">Anônimo</string>
+    <string name="detail_action_navigate">Navegar</string>
+    <string name="detail_action_review">Avaliar</string>
+    <string name="detail_action_verify">Verificar</string>
+    <string name="detail_action_verified">Verificado</string>
+    <string name="detail_action_report">Denunciar</string>
+    <string name="detail_report_title">Denunciar este local</string>
+    <string name="detail_report_desc">Por que isso deve ser denunciado?</string>
+    <string name="detail_report_label">Motivo</string>
+    <string name="detail_report_submit">Enviar Denúncia</string>
+    <string name="map_search_hint">Pesquisar no WayLoo…</string>
+    <string name="map_no_results">Nenhum resultado encontrado na sua área.</string>
+    <string name="map_nearest">Mais Próximo</string>
+    <string name="detail_nav_choice">Escolher Navegação</string>
+
+    <!-- Add Toilet -->
+    <string name="add_title">Adicionar Toalete</string>
+    <string name="add_instructions">Toque para soltar um pino</string>
+    <string name="add_location_required">Localização necessária para salvar</string>
+    <string name="add_field_name">Nome do local</string>
+    <string name="add_field_name_placeholder">ex: Park Cafe</string>
+    <string name="add_field_type">Tipo</string>
+    <string name="add_field_price_placeholder">0.00</string>
+    <string name="add_field_note">Nota</string>
+    <string name="add_field_note_placeholder">Limpeza, acessibilidade, equipe…</string>
+    <string name="add_field_rating">Avaliação</string>
+    <string name="add_rating_optional">Opcional</string>
+    <string name="add_field_hours">Horário de Funcionamento</string>
+    <string name="add_field_hours_known">Você sabe o horário de funcionamento?</string>
+    <string name="add_field_hours_unknown_hint">Ao escolher Não, o horário continuará marcado como desconhecido.</string>
+    <string name="add_field_hours_from">Abre às</string>
+    <string name="add_field_hours_to">Fecha às</string>
+    <string name="add_field_women">Adequado para mulheres</string>
+    <string name="add_field_women_desc">Seguro e limpo para mulheres</string>
+    <string name="add_field_handicap">Acessível para deficientes</string>
+    <string name="add_field_handicap_desc">Adequado para pessoas com deficiência</string>
+    <string name="add_button_save">SALVAR LOCALIZAÇÃO</string>
+    
+    <!-- Auth -->
+    <string name="login_subtitle">Encontre o seu trono.</string>
+    <string name="login_field_name">Nome</string>
+    <string name="login_field_email">Email</string>
+    <string name="login_field_password">Senha</string>
+    <string name="login_forgot_password">Esqueceu a senha?</string>
+    <string name="login_button_signin">Entrar</string>
+    <string name="login_button_signup">Criar Conta</string>
+    <string name="login_toggle_signup">Não tem uma conta? Cadastre-se</string>
+    <string name="login_toggle_signin">Já tem uma conta? Entrar</string>
+    <string name="login_recovery_title">Redefinir Senha</string>
+    <string name="login_recovery_desc">Digite seu email para receber um link de redefinição de senha.</string>
+    <string name="login_recovery_button">Enviar Link</string>
+
+    <!-- New Features (Phase 5) -->
+    <string name="features_and_amenities">Estrutura e Facilidades</string>
+    <string name="toilet_style">Tipo de Vaso</string>
+    <string name="style_seated">Padrão (Sentado)</string>
+    <string name="style_squat">Turco (Cócoras)</string>
+    <string name="style_both">Ambos</string>
+    <string name="amenities">Comodidades</string>
+    <string name="amenity_bidet">Ducha Higiênica</string>
+    <string name="amenity_sink">Pia</string>
+    <string name="accessibility">Acessibilidade</string>
+    <string name="access_wheelchair">Cadeirante</string>
+    <string name="access_eurokey">Eurokey</string>
+    <string name="access_baby">Fraldário</string>
+    <string name="weekend_hours_different">Horário diferente no fim de semana?</string>
+    <string name="filter_all">Todos</string>
+    <string name="error_moderation_failed">Seu texto contém conteúdo impróprio e não pôde ser publicado.</string>
+    <string name="ugc_eula_footer">Ao postar, você concorda com nossos %1$s. Temos tolerância zero para conteúdo ofensivo ou comportamento abusivo. Conteúdo ofensivo será removido em até 24 horas.</string>
+    <string name="action_block_user">Bloquear Usuário</string>
+    <string name="action_contact_support">Contatar suporte</string>
+    <string name="section_support">SUPORTE</string>
+    <string name="report_submitted">Denúncia enviada</string>
+    <string name="review_submitted">Avaliação enviada</string>
+    <string name="debug_pro_map_style">Usar estilo Pro do mapa</string>
+    <string name="debug_pro_map_style_desc">Somente debug: carrega o MapTiler em vez do estilo de mapa gratuito.</string>
+    <string name="debug_pro_map_style_ready">Chave do MapTiler detectada. O estilo pago do mapa está pronto.</string>
+    <string name="debug_pro_map_style_missing_key">A chave do MapTiler está ausente, então o app voltará para o estilo de mapa gratuito.</string>
+    <string name="review_rate_title">Avalie este local</string>
+    <string name="review_comment_hint">Escreva sua experiência (opcional)…</string>
+    <string name="review_submit">ENVIAR AVALIAÇÃO</string>
+    <string name="nav_in_app">Navegação no app</string>
+    <string name="nav_finding_route">Procurando rota…</string>
+    <string name="nav_arrived">Você chegou!</string>
+    <string name="nav_stop">Parar</string>
+    <string name="nav_done">Pronto</string>
+    <string name="nav_then">Depois</string>
+    <string name="nav_google_maps">Google Maps</string>
+    <string name="nav_waze">Waze</string>
+    <string name="login_button_google">Continuar com Google</string>
+    <string name="login_or_divider">ou</string>
+    <string name="google_sign_in_not_configured">O login com Google nao esta configurado para esta build.</string>
+    <string name="google_sign_in_unavailable">O login com Google nao esta disponivel agora. Verifique a configuracao OAuth do app no Google Cloud Console.</string>
+    <string name="detail_action_share">Compartilhar</string>
+    <string name="medical_special">Médico &amp; Especial</string>
+    <string name="feature_changing_places">Fraldário Completo</string>
+    <string name="feature_ostomy">Amigável para Ostomia</string>
+    <string name="feature_sympathetic">Acesso Livre</string>
+    <string name="filters_title">Filtros</string>
+    <string name="filters_reset">Resetar</string>
+    <string name="filters_type">Tipo</string>
+    <string name="filters_free_only">Apenas Grátis</string>
+    <string name="filters_free_only_desc">Mostrar apenas toaletes gratuitos</string>
+    <string name="filters_open_now">Aberto Agora</string>
+    <string name="filters_open_now_desc">Manter locais com horário desconhecido visíveis</string>
+    <string name="filters_wheelchair_desc">Mostrar apenas locais acessíveis</string>
+    <string name="filters_eurokey_desc">Mostrar apenas locais compatíveis com Eurokey</string>
+    <string name="filters_baby_desc">Mostrar locais com fraldário</string>
+    <string name="filters_bidet_desc">Mostrar locais com ducha higiênica</string>
+    <string name="filters_sink_desc">Mostrar locais com pia</string>
+    <string name="filters_medical_section">Médico &amp; Acessibilidade</string>
+    <string name="filters_changing_places_desc">Mostrar locais com assistência completa</string>
+    <string name="filters_ostomy_desc">Mostrar locais adequados para ostomia</string>
+    <string name="filters_sympathetic_desc">Mostrar locais com acesso livre</string>
+    <string name="filters_min_rating">Avaliação Mínima</string>
+    <string name="filters_any">Qualquer</string>
+    <string name="status_active">Ativo</string>
+    <string name="settings_health">Saúde &amp; Acessibilidade</string>
+    <string name="needs_nav_title">Minhas Necessidades</string>
+    <string name="needs_profile_hint">Personalize o mapa para a sua condição</string>
+    <string name="needs_subtitle">Personalize o mapa de acordo com suas necessidades. Sua condição fica apenas neste dispositivo.</string>
+    <string name="needs_condition_header">Condição</string>
+    <string name="needs_requirements_header">Eu preciso</string>
+    <string name="needs_changing_places">Fraldário Completo (guincho, maca)</string>
+    <string name="needs_ostomy">Amigável para ostomia (prateleira, espelho)</string>
+    <string name="needs_sympathetic">Entrada sem compra</string>
+    <string name="needs_baby">Fraldário</string>
+    <string name="needs_wheelchair">Acessível para cadeirantes</string>
+    <string name="needs_free">Apenas toaletes gratuitos</string>
+    <string name="needs_auto_filter">Filtro automático do mapa</string>
+    <string name="needs_privacy_note">Sua condição nunca sai deste dispositivo. Com o filtro automático ativado, apenas os filtros do mapa que ele liga (por ex. adequado para ostomia) são enviados ao nosso servidor, sem a sua conta, e não são armazenados.</string>
+    <string name="needs_onboarding_title">O que é importante para você?</string>
+    <string name="needs_onboarding_subtitle">Escolha o que precisa. Você pode mudar depois no perfil.</string>
+    <string name="needs_onboarding_show_map">Mostrar meu mapa</string>
+    <string name="needs_onboarding_any">Mostrar todos os banheiros</string>
+    <string name="condition_none">Nenhuma</string>
+    <string name="condition_ibd">DII</string>
+    <string name="condition_crohns">Doença de Crohn</string>
+    <string name="condition_colitis">Colite Ulcerativa</string>
+    <string name="condition_ostomy">Ostomia</string>
+    <string name="condition_pregnancy">Gravidez</string>
+    <string name="condition_other">Outra</string>
+    <string name="add_section_details">DETALHES</string>
+    <string name="support_email_subject">WayLoo Pedido de Suporte (Android)</string>
+    <string name="action_send_email">Enviar email…</string>
+
+    <!-- Feature parity additions -->
+    <string name="filter_mismatch_warning">Este banheiro não corresponde aos filtros ativos.</string>
+    <string name="action_hide_pin">Ocultar este pino</string>
+    <string name="detail_action_suggest_edit">Sugerir edição</string>
+    <string name="detail_action_edit">Editar local</string>
+    <string name="verify_proximity_hint">Deve estar a menos de 100 m</string>
+    <string name="edit_sheet_title">Sugerir edição</string>
+    <string name="edit_sheet_title_owner">Editar local</string>
+    <string name="edit_sheet_submit">Enviar proposta</string>
+    <string name="edit_sheet_submit_owner">Salvar alterações</string>
+    <string name="edit_sheet_no_changes">Nenhuma alteração detectada</string>
+    <string name="edit_submitted">Proposta de edição enviada</string>
+    <string name="edit_saved">Alterações salvas</string>
+    <string name="edit_field_price">Preço</string>
+    <string name="price_free">Grátis</string>
+    <string name="pro_paywall_title">Seja Pro</string>
+    <string name="pro_paywall_subtitle">Desbloqueie mapas offline e MapTiler</string>
+    <string name="pro_paywall_cta">Continuar</string>
+    <string name="pro_paywall_pro_active">Pro ativo</string>
+    <string name="pro_paywall_settings_entry">Seja Pro</string>
+    <string name="pro_paywall_settings_subtitle">Mapas offline, estilo premium e mais</string>
+    <string name="pro_restore">Restaurar Compras</string>
+    <string name="pro_locked_hint">Recurso Pro</string>
+    <string name="offline_maps_title">Mapas Offline</string>
+    <string name="offline_maps_download">Baixar</string>
+    <string name="offline_maps_delete">Excluir</string>
+    <string name="offline_maps_downloading">Baixando…</string>
+    <string name="offline_maps_downloaded">Baixado</string>
+    <string name="offline_maps_total_size">Total: %1$s</string>
+    <string name="offline_maps_search">Pesquisar regiões…</string>
+    <string name="offline_maps_pro_only">Mapas offline são um recurso Pro</string>
+
+    <!-- Common actions -->
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_close">Fechar</string>
+    <string name="nav_back">Voltar</string>
+    <string name="map_filter">Filtrar</string>
+    <string name="map_my_location">Minha localização</string>
+
+    <!-- Profile actions -->
+    <string name="profile_default_name">Loo Navigator</string>
+    <string name="profile_delete_action">Excluir</string>
+    <string name="profile_settings_action">Configurações</string>
+
+    <!-- Reviews -->
+    <string name="review_submitting">Enviando…</string>
+
+    <!-- Pro / Paywall -->
+    <string name="pro_best_value">MELHOR OFERTA</string>
+    <string name="pro_one_time">Pagamento único</string>
+    <string name="pro_per_month">mês</string>
+    <string name="pro_per_week">semana</string>
+    <string name="pro_purchasing">Comprando…</string>
+    <string name="toilet_type_public">Público</string>
+    <string name="toilet_type_cafe">Café</string>
+    <string name="toilet_type_mall">Shopping</string>
+    <string name="toilet_type_restaurant">Restaurante</string>
+    <string name="toilet_type_parking">Estacionamento</string>
+    <string name="toilet_type_hotel">Hotel</string>
+    <string name="toilet_type_fastfood">Fast food</string>
+    <string name="toilet_type_other">Outro</string>
+    <string name="search_empty_title">Encontre um banheiro</string>
+    <string name="search_empty_message">Digite o nome de um lugar ou uma palavra da nota dele.</string>
+    <string name="map_location_needed">Ative a localização para encontrar o banheiro mais próximo.</string>
+    <string name="map_loading">Carregando</string>
+
+    <!-- LooCation → WayLoo rename notice -->
+    <string name="rebrand_title">LooCation agora é WayLoo</string>
+    <string name="rebrand_subtitle">Nome novo, o mesmo app. Nada muda para você.</string>
+    <string name="rebrand_point_map">O mesmo mapa e todos os banheiros que você conhece.</string>
+    <string name="rebrand_point_account">Sua conta, avaliações e lugares adicionados continuam iguais.</string>
+    <string name="rebrand_point_pro">Compras e o Pro continuam automaticamente.</string>
+    <string name="rebrand_point_free">Continua grátis para todos.</string>
+    <string name="rebrand_continue">Continuar</string>
+
+    <!-- Venue (where the toilet is), separate from the toilet type -->
+    <string name="venue_section">Local</string>
+    <string name="venue_none">Não especificado</string>
+    <string name="venue_library">Biblioteca</string>
+    <string name="venue_park">Parque</string>
+    <string name="venue_rest_area">Área de descanso</string>
+    <string name="venue_filter_hint">Sem nada selecionado, são mostrados banheiros em todos os tipos de local.</string>
+    <string name="onboarding_welcome_title">Encontre um banheiro.\nFique tranquilo.</string>
+    <string name="onboarding_welcome_subtitle">Encontre um banheiro por perto que atenda às suas necessidades.</string>
+    <string name="onboarding_nearby_title">Encontre um lugar por perto</string>
+    <string name="onboarding_nearby_detail">Veja banheiros próximos ou pesquise em outra região.</string>
+    <string name="onboarding_match_title">Saiba antes de ir</string>
+    <string name="onboarding_match_detail">Confira o acesso, as comodidades e as avaliações da comunidade.</string>
+    <string name="onboarding_route_title">Chegue com confiança</string>
+    <string name="onboarding_route_detail">Abra um lugar e veja como chegar a pé.</string>
+    <string name="onboarding_direct_map">Ir direto ao mapa</string>
+    <string name="onboarding_get_started">Personalizar meu mapa</string>
+    <string name="onboarding_no_account">Explore o mapa grátis. Sem precisar de conta.</string>
+    <string name="onboarding_back">Voltar</string>
+    <string name="onboarding_progress">Etapa %1$d de 3</string>
+    <string name="onboarding_apply_needs">Usar estas preferências</string>
+    <string name="onboarding_continue">Continuar</string>
+    <string name="onboarding_skip_needs">Pular personalização</string>
+    <string name="onboarding_filter_hint">Os lugares devem atender a todas as escolhas.</string>
+    <string name="onboarding_private">Suas escolhas ficam neste aparelho.</string>
+    <string name="onboarding_location_title">O que tem por perto?</string>
+    <string name="onboarding_location_subtitle">Use sua localização para ver os banheiros mais próximos que atendam às suas necessidades.</string>
+    <string name="onboarding_without_location_title">Você pode pesquisar em qualquer lugar</string>
+    <string name="onboarding_without_location_detail">Ou explore o mapa e pesquise uma cidade sem compartilhar sua localização.</string>
+    <string name="onboarding_allow_location">Usar minha localização</string>
+    <string name="onboarding_skip_location">Continuar sem localização</string>
+    <string name="onboarding_need_free">Grátis</string>
+    <string name="onboarding_need_wheelchair">Acessível</string>
+    <string name="onboarding_need_baby">Trocador</string>
+    <string name="onboarding_need_sympathetic">Sem consumo</string>
+    <string name="onboarding_need_changing_places">Changing Places</string>
+    <string name="onboarding_need_changing_places_detail">Elevador, maca</string>
+    <string name="onboarding_need_ostomy">Para ostomia</string>
+    <string name="onboarding_need_ostomy_detail">Prateleira, espelho</string>
+
+    <string name="report_failed">Não foi possível enviar a denúncia. Verifique sua conexão e tente novamente.</string>
+    <string name="detail_report_review_title">Denunciar esta avaliação</string>
+    <string name="detail_report_review_desc">Por que esta avaliação deve ser denunciada?</string>
+
+    <string name="legal_consent_signup">Tenho pelo menos 16 anos e concordo com os %1$s e a %2$s.</string>
+    <string name="legal_consent_continue">Ao continuar, você confirma que tem pelo menos 16 anos e concorda com os %1$s e a %2$s.</string>
+    <string name="settings_data_sources">Fontes de dados</string>
+
+    <string name="needs_consent_title">Seu consentimento</string>
+    <string name="needs_consent_text">Minhas Necessidades usa informações sobre a sua saúde. Ao tocar em “Concordo”, você dá seu consentimento explícito para armazená-las neste dispositivo e para enviar os filtros do mapa correspondentes (por ex. “adequado para ostomia”) com as buscas no mapa, sem a sua conta. Você precisa ter pelo menos 16 anos. Você pode retirar o consentimento a qualquer momento com “Excluir meus dados”. Detalhes na %2$s.</string>
+    <string name="needs_consent_agree">Concordo</string>
+
+    <string name="needs_delete_button">Excluir meus dados</string>
+    <string name="needs_delete_title">Excluir os dados de Minhas Necessidades?</string>
+    <string name="needs_delete_message">Sua condição e necessidades serão removidas deste dispositivo, e os filtros do mapa não serão mais ativados automaticamente.</string>
+    <string name="needs_delete_confirm">Excluir</string>
+</resources>

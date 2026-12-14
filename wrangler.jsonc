@@ -1,0 +1,50 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rino",
+  "main": "backend/src/website.ts",
+  "compatibility_date": "2026-04-24",
+  "workers_dev": false,
+  "preview_urls": true,
+  "routes": [{ "pattern": "urinomapa.com", "custom_domain": true }],
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "web",
+    "binding": "ASSETS",
+    "run_worker_first": ["/uk/*", "/us/*", "/toilet/*", "/sitemap.xml", "/robots.txt", "/map", "/map.html", "/map-data"]
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "urinomapa-db",
+    "database_id": "3888293e-5045-4f02-ade4-4eb892847623"
+  }],
+  "vars": {
+    "SEO_ORIGIN": "https://urinomapa.com",
+    "SEO_CACHE_NAMESPACE": "rino-production",
+    "SEO_INDEXING_ENABLED": "true",
+    "SEO_TELEMETRYDECK_APP_ID": "BBD73440-AF19-4B90-9EAD-985D3620F9EE"
+  },
+  "compatibility_flags": [
+    "nodejs_compat",
+    "global_fetch_strictly_public"
+  ],
+  "env": {
+    "staging": {
+      "name": "rino-staging",
+      "workers_dev": true,
+      "routes": [],
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "urinomapa-db-staging",
+        "database_id": "bd9f7ab9-7cbb-45bd-9931-b43e4a8bffde"
+      }],
+      "vars": {
+        "SEO_ORIGIN": "https://urinomapa.com",
+        "SEO_CACHE_NAMESPACE": "rino-staging",
+        "SEO_INDEXING_ENABLED": "false",
+        "SEO_TELEMETRYDECK_APP_ID": "BBD73440-AF19-4B90-9EAD-985D3620F9EE"
+      }
+    }
+  }
+}

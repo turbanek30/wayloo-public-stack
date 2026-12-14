@@ -1,0 +1,78 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Navigate to the nearest toilet with ${applicationName}" : {
+      "comment" : "Siri phrase of the App Shortcut. Must contain ${applicationName}.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naviguj k nejbližšímu záchodu ve ${applicationName}"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navigate to the nearest toilet with ${applicationName}"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegar até o banheiro mais próximo com o ${applicationName}"
+          }
+        }
+      }
+    },
+    "Nearest toilet in ${applicationName}" : {
+      "comment" : "Siri phrase of the App Shortcut. Must contain ${applicationName}.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nejbližší záchod ve ${applicationName}"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nearest toilet in ${applicationName}"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Banheiro mais próximo no ${applicationName}"
+          }
+        }
+      }
+    },
+    "Take me to the nearest toilet with ${applicationName}" : {
+      "comment" : "Siri phrase of the App Shortcut. Must contain ${applicationName}.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doveď mě k nejbližšímu záchodu ve ${applicationName}"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Take me to the nearest toilet with ${applicationName}"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Me leve ao banheiro mais próximo com o ${applicationName}"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

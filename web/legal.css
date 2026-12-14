@@ -1,0 +1,84 @@
+/* ==========================================================================
+   WayLoo "Oura Warm" - legal pages (privacy, terms, account deletion)
+   Warm canvas, Instrument Serif headings, Hanken Grotesk body. Tokens, header,
+   footer and consent banner come from site.css.
+   ========================================================================== */
+
+.document-page { min-height: 100vh; display: flex; flex-direction: column; background: var(--canvas) linear-gradient(180deg, var(--canvas-wash) 0, var(--canvas) 640px) no-repeat; }
+.document-main { flex: 1; }
+.document-main :where(h1, h2, p, ul) { margin-top: 0; margin-bottom: 0; }
+
+/* Hero */
+.doc-hero { width: 100%; max-width: 780px; margin: 0 auto; padding: clamp(56px, 9vw, 112px) var(--gutter) clamp(36px, 5vw, 64px); text-align: center; }
+.doc-hero__icon { display: grid; place-items: center; width: 64px; height: 64px; margin: 0 auto 28px; border-radius: 50%; background: var(--card); color: var(--teal-700); }
+.doc-hero__icon svg { width: 28px; height: 28px; }
+.doc-hero__eyebrow { display: inline-flex; align-items: center; margin-bottom: 20px; padding: 8px 14px; border-radius: var(--r-pill); background: var(--teal-100); color: var(--teal-700); font: 600 .75rem/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; }
+.doc-hero__title { font-family: var(--font-display); font-size: clamp(2.75rem, 1.5rem + 5vw, 5rem); font-weight: 400; line-height: .98; letter-spacing: -.025em; color: var(--ink-900); }
+.doc-hero__sub { max-width: 34em; margin: 22px auto 0; color: var(--ink-700); font-size: clamp(1.0625rem, 1rem + .4vw, 1.25rem); line-height: 1.55; text-wrap: pretty; }
+
+/* Content */
+.content { width: 100%; max-width: 780px; margin: 0 auto; padding: 0 var(--gutter) clamp(64px, 9vw, 112px); flex: 1; }
+.doc-card { overflow: hidden; border-radius: var(--r-lg); background: var(--card); }
+.doc-section { padding: clamp(26px, 3.5vw, 40px) clamp(22px, 4.5vw, 52px); border-bottom: 1px solid var(--hairline); }
+.doc-section:last-child { border-bottom: 0; }
+.doc-section-header { display: flex; align-items: center; gap: 16px; margin-bottom: 14px; }
+.section-num { display: grid; place-items: center; flex: none; min-width: 38px; height: 38px; padding: 0 6px; border-radius: 50%; background: var(--canvas); color: var(--ink-500); font: 600 .75rem/1 var(--font-body); font-variant-numeric: lining-nums tabular-nums; letter-spacing: .04em; }
+.doc-section h2 { font-family: var(--font-display); font-size: clamp(1.5rem, 1.3rem + .8vw, 1.875rem); font-weight: 400; line-height: 1.15; letter-spacing: -.01em; color: var(--ink-900); }
+.doc-section p, .doc-section ul { margin-left: 54px; color: var(--ink-700); font-size: 1rem; line-height: 1.7; }
+.doc-section p + p { margin-top: 12px; }
+.doc-section p + ul { margin-top: 12px; }
+.doc-section ul + p { margin-top: 14px; }
+.doc-section ul { padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.doc-section ul li { position: relative; padding-left: 20px; }
+.doc-section ul li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--teal-700); }
+.doc-section strong { color: var(--ink-900); font-weight: 600; }
+.doc-section code { padding: 2px 7px; border-radius: 6px; background: var(--canvas); color: var(--ink-900); font: .9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+.doc-section a { color: var(--teal-700); font-weight: 500; text-decoration: underline; text-decoration-color: rgba(10, 111, 100, .4); text-underline-offset: 3px; overflow-wrap: anywhere; transition: text-decoration-color .15s linear; }
+.doc-section a:hover { text-decoration-color: var(--teal-700); }
+
+.last-updated { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 36px; color: var(--ink-500); font-size: .8125rem; letter-spacing: .04em; }
+.last-updated::before, .last-updated::after { content: ""; flex: 1; height: 1px; background: var(--hairline); }
+
+@media (max-width: 640px) {
+  .doc-hero__icon { width: 56px; height: 56px; margin-bottom: 22px; }
+  .doc-section p, .doc-section ul { margin-left: 0; }
+  .doc-section-header { gap: 12px; }
+  .section-num { min-width: 34px; height: 34px; }
+  .doc-card { border-radius: var(--r-md); }
+}
+
+/* Language switch, summary box, numbered lists and tables of the legal pages (EN + /cs/). */
+.lang-switch { display: inline-flex; gap: 4px; margin-top: 24px; padding: 4px; border-radius: var(--r-pill); background: var(--card); font: 600 .8125rem/1.2 var(--font-body); }
+.lang-switch a { padding: 7px 14px; border-radius: var(--r-pill); color: var(--ink-700); text-decoration: none; transition: color .15s linear, background-color .15s linear; }
+.lang-switch a:hover { color: var(--ink-900); }
+.lang-switch a[aria-current="page"] { background: var(--teal-100); color: var(--teal-700); }
+
+.summary { margin-bottom: 24px; padding: clamp(22px, 3.5vw, 32px) clamp(22px, 4.5vw, 40px); border-radius: var(--r-lg); background: var(--teal-100); }
+.summary h2 { margin: 0 0 14px; font-family: var(--font-display); font-size: clamp(1.375rem, 1.2rem + .6vw, 1.625rem); font-weight: 400; line-height: 1.15; color: var(--ink-900); }
+.summary ul { margin: 0; padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.summary li { position: relative; padding-left: 20px; color: var(--ink-900); font-size: 1rem; line-height: 1.6; }
+.summary li::before { content: ""; position: absolute; left: 0; top: .72em; width: 6px; height: 6px; border-radius: 50%; background: var(--teal-700); }
+.summary-note { margin: 16px 0 0; color: var(--ink-700); font-size: .875rem; line-height: 1.65; }
+.summary a { color: var(--teal-700); font-weight: 500; text-underline-offset: 3px; }
+
+.doc-section ol { margin: 12px 0 0 54px; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: var(--ink-700); font-size: 1rem; line-height: 1.7; }
+.doc-section ol li::marker { color: var(--teal-700); font-weight: 600; }
+.doc-section ol + p, .doc-section .table-wrap + p { margin-top: 14px; }
+
+.table-wrap { margin-left: 54px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.doc-table { width: 100%; border-collapse: collapse; font-size: .875rem; line-height: 1.55; }
+.doc-table th, .doc-table td { padding: 12px; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top; }
+.doc-table th { color: var(--ink-900); font-weight: 600; }
+.doc-table td { color: var(--ink-700); }
+.doc-table tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 640px) {
+  .doc-section ol, .table-wrap { margin-left: 0; }
+  /* Phones: each table row becomes a block, with the column name above each value. */
+  .doc-table thead { display: none; }
+  .doc-table, .doc-table tbody, .doc-table tr, .doc-table td { display: block; width: 100%; }
+  .doc-table tr { padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+  .doc-table tr:last-child { border-bottom: 0; }
+  .doc-table td { padding: 4px 0; border: 0; }
+  .doc-table td::before { content: attr(data-label); display: block; margin-bottom: 2px; color: var(--ink-900); font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+}

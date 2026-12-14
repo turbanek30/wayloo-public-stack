@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Android 12+ backup and device-to-device transfer rules.
+   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
+
+   android:allowBackup="false" turns off cloud backup, but on Android 12+ it does not
+   stop device-to-device transfer, so the files are excluded here explicitly:
+   - my_needs_secure: the My Needs health profile, which must stay on this device.
+   - loocation_auth_secure: the session. Both are EncryptedSharedPreferences whose
+     Keystore key never leaves the device, so a transferred copy could not even be
+     decrypted on the new phone.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="my_needs_secure.xml" />
+        <exclude domain="sharedpref" path="loocation_auth_secure.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="my_needs_secure.xml" />
+        <exclude domain="sharedpref" path="loocation_auth_secure.xml" />
+    </device-transfer>
+</data-extraction-rules>

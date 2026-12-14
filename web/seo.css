@@ -1,0 +1,330 @@
+/* ==========================================================================
+   WayLoo "Oura Warm" - server-rendered SEO pages (city, category, district,
+   landmark, toilet, California report, message/404). CSS only: the HTML emitted by
+   backend/src/seo/render.ts, report.ts and website.ts is untouched. Tokens,
+   header, footer and consent banner come from site.css (loaded first).
+   ========================================================================== */
+
+.seo-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--canvas) linear-gradient(180deg, var(--canvas-wash) 0, var(--canvas) 720px) no-repeat;
+}
+
+main {
+  width: 100%;
+  flex: 1;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 var(--gutter) clamp(72px, 9vw, 120px);
+}
+main > section { margin-bottom: clamp(56px, 7vw, 104px); }
+main a { color: var(--teal-700); text-underline-offset: 3px; }
+main a:hover { color: var(--ink-900); }
+h1, h2, h3 { overflow-wrap: anywhere; }
+main h2 { margin: 0 0 24px; font-size: clamp(2rem, 1.5rem + 1.8vw, 3rem); line-height: 1.05; letter-spacing: -.015em; }
+/* Balanced wrapping splits the proper noun in "Restrooms near New York landmarks" into "New / York" on
+   every phone width; the greedy default keeps "New York" together and leaves one whole word on the last line. */
+.related h2 { text-wrap: wrap; }
+
+/* ---------- Breadcrumbs + hero ----------------------------------------- */
+
+.breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; margin: 28px 0 clamp(28px, 4vw, 48px); color: var(--ink-500); font-size: .875rem; }
+.breadcrumbs a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-500); text-decoration: none; }
+.breadcrumbs a:hover { color: var(--ink-900); text-decoration: underline; }
+.breadcrumbs a:last-of-type { color: var(--ink-900); font-weight: 600; }
+/* The markup is <a>..</a><span aria-hidden> / </span><a>..</a>. As flex items the separators wrap on
+   their own and strand a slash at the end of a line, with the current page alone on the next.
+   So the spans are hidden and each crumb after the first draws the slash before itself: the
+   slash always travels with the crumb it introduces. It is out of flow, so a hovered link's
+   underline does not run through it. */
+.breadcrumbs > span { display: none; }
+.breadcrumbs > a + span + a { position: relative; padding-left: 13px; }
+.breadcrumbs > a + span + a::before { content: "/"; position: absolute; left: 0; top: 50%; transform: translateY(-50%); color: var(--ink-500); font-weight: 400; }
+
+.hero { max-width: 900px; margin-bottom: clamp(48px, 6vw, 72px); }
+.eyebrow { display: inline-flex; align-items: center; margin: 0; padding: 8px 14px; border-radius: var(--r-pill); background: var(--teal-100); color: var(--teal-700); font: 600 .75rem/1.2 var(--font-body); letter-spacing: .1em; text-transform: uppercase; }
+main h1 { margin: 24px 0 26px; font-size: clamp(2.75rem, 1.5rem + 5vw, 5.5rem); line-height: .98; letter-spacing: -.025em; }
+.intro { max-width: 30em; margin: 0 0 14px; color: var(--ink-700); font-size: clamp(1.25rem, 1.05rem + .7vw, 1.625rem); line-height: 1.4; }
+.scope, .muted { color: var(--ink-500); font-size: .9375rem; line-height: 1.6; }
+.scope { max-width: 42em; }
+
+.category-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.category-filters a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--r-pill);
+  color: var(--ink-900);
+  font-size: .9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s linear, color .15s linear;
+}
+.category-filters a:hover { background: var(--card); color: var(--ink-900); }
+.category-filters a[aria-current="page"] { border-color: var(--ink-900); background: var(--ink-900); color: var(--canvas); }
+.category-filters span { color: var(--ink-500); font-variant-numeric: tabular-nums; font-weight: 500; }
+.category-filters a[aria-current="page"] span { color: rgba(244, 241, 236, .72); }
+
+.app-download { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; max-width: 780px; margin-top: 40px; padding: 22px 26px; border-radius: var(--r-lg); background: var(--card); }
+.app-download p { flex: 1 1 260px; margin: 0; color: var(--ink-700); font-size: 1rem; line-height: 1.5; }
+
+/* ---------- Facts row (was four pale tiles) ---------------------------- */
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 clamp(48px, 6vw, 80px); border-block: 1px solid var(--hairline); }
+.stats div { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 32px 28px 28px; border-left: 1px solid var(--hairline); }
+.stats div:first-child { padding-left: 0; border-left: 0; }
+.stats strong { color: var(--ink-900); font: 500 clamp(2.25rem, 1.6rem + 2.2vw, 3.5rem)/1 var(--font-body); font-variant-numeric: lining-nums tabular-nums; font-feature-settings: "lnum" 1, "tnum" 1; letter-spacing: -.035em; }
+.stats span { color: var(--ink-500); font-size: .9375rem; line-height: 1.4; }
+
+/* ---------- Map: a night-map placeholder until Leaflet loads ----------- */
+
+.section-title { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.section-title h2 { margin: 0; }
+.section-title > span { flex: none; padding: 7px 16px; border-radius: var(--r-pill); background: var(--card); color: var(--ink-700); font-size: .875rem; font-weight: 600; }
+
+#seo-map {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 380px;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--r-lg);
+  background:
+    radial-gradient(circle at 18% 34%, #2BB5A6 0 6px, rgba(43, 181, 166, .26) 7px 15px, transparent 16px),
+    radial-gradient(circle at 31% 68%, #2BB5A6 0 6px, rgba(43, 181, 166, .26) 7px 15px, transparent 16px),
+    radial-gradient(circle at 63% 26%, #2BB5A6 0 6px, rgba(43, 181, 166, .26) 7px 15px, transparent 16px),
+    radial-gradient(circle at 80% 62%, #F2A541 0 6px, rgba(242, 165, 65, .28) 7px 15px, transparent 16px),
+    radial-gradient(circle at 90% 30%, #2BB5A6 0 5px, rgba(43, 181, 166, .22) 6px 12px, transparent 13px),
+    repeating-linear-gradient(29deg, rgba(244, 241, 236, .06) 0 1px, transparent 1px 54px),
+    repeating-linear-gradient(119deg, rgba(244, 241, 236, .045) 0 1px, transparent 1px 170px),
+    radial-gradient(60% 80% at 70% 70%, rgba(43, 181, 166, .2), transparent 70%),
+    linear-gradient(180deg, #0C1A24, #10222C);
+}
+#seo-map > p { position: relative; max-width: 30em; margin: 0; padding: 20px 28px; border-radius: var(--r-md); background: rgba(12, 26, 36, .72); color: var(--on-night); text-align: center; font-size: 1rem; line-height: 1.55; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.map-section > .muted { margin: 14px 0 0; }
+#results-title, #map-title { scroll-margin-top: calc(var(--header-h) + 12px); }
+
+/* ---------- Results ----------------------------------------------------- */
+
+section[aria-labelledby="results-title"], main > section:has(> .toilet-card) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+section[aria-labelledby="results-title"] > .section-title, main > section:has(> .toilet-card) > :is(h2, .section-title) { grid-column: 1 / -1; margin-bottom: 8px; }
+section[aria-labelledby="results-title"] > :not(.section-title):not(.toilet-card), main > section:has(> .toilet-card) > :not(h2):not(.section-title):not(.toilet-card) { grid-column: 1 / -1; }
+
+/* one result (the toilet page's own record): a single column, so the card is not left in the
+   left half of an empty two-column grid */
+section:has(> .toilet-card:only-of-type) { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+
+.toilet-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: clamp(24px, 2.6vw, 34px);
+  border: 0;
+  border-radius: var(--r-lg);
+  background: var(--card);
+  scroll-margin-top: calc(var(--header-h) + 12px);
+}
+.toilet-card:target { box-shadow: 0 0 0 2px var(--teal-700); }
+.card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.card-top h3 { color: var(--ink-900); font-size: clamp(1.625rem, 1.3rem + .9vw, 2.125rem); line-height: 1.08; letter-spacing: -.01em; }
+.card-top h3 a { padding-block: 5px; color: inherit; text-decoration: none; }
+.card-top h3 a:hover { color: var(--teal-700); text-decoration: underline; text-underline-offset: 4px; }
+.card-top > span { flex: none; color: var(--ink-500); font-size: .875rem; white-space: nowrap; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 18px; padding: 0; list-style: none; }
+.facts li { padding: 6px 13px; border-radius: var(--r-pill); background: var(--canvas); color: var(--ink-700); font-size: .8125rem; font-weight: 500; line-height: 1.35; }
+.hours, .note { margin: 0 0 10px; overflow-wrap: anywhere; white-space: pre-line; font-size: .9375rem; line-height: 1.55; }
+.hours { color: var(--ink-900); font-weight: 500; }
+.note { padding-left: 14px; border-left: 2px solid var(--hairline-strong); color: var(--ink-700); }
+.toilet-card > .muted { margin: 0 0 4px; font-size: .875rem; }
+.trust { margin: 0; color: var(--ink-500); font-size: .8125rem; line-height: 1.5; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 24px; }
+.card-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1.5px solid var(--ink-900);
+  border-radius: var(--r-pill);
+  color: var(--ink-900);
+  font-size: .9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s linear, color .15s linear;
+}
+.card-actions a:hover { background: var(--ink-900); color: var(--canvas); }
+.card-actions a:last-child { background: var(--ink-900); color: var(--canvas); }
+.card-actions a:last-child:hover { background: #46413A; border-color: #46413A; }
+
+/* ---------- Related links + data note ----------------------------------- */
+
+.link-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.link-grid a { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; padding: 16px 24px; border-radius: var(--r-md); background: var(--card); color: var(--ink-900); font-size: 1rem; font-weight: 600; line-height: 1.35; text-decoration: none; transition: background-color .15s linear; }
+.link-grid a::after { content: "\2192"; flex: none; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid var(--hairline-strong); border-radius: 50%; font-weight: 400; transition: background-color .2s linear, border-color .2s linear; }
+.link-grid a:hover { background: var(--sand-deep); color: var(--ink-900); }
+.link-grid a:hover::after { border-color: var(--teal-500); background: var(--teal-500); }
+.link-grid a > span { margin-left: auto; color: var(--ink-500); font-weight: 500; }
+
+.data-note { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 0 clamp(32px, 6vw, 96px); padding: clamp(32px, 4vw, 56px) 0 0; border-top: 1px solid var(--hairline); }
+.data-note h2 { grid-column: 1; grid-row: 1 / span 4; margin: 0; font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem); }
+.data-note p { grid-column: 2; max-width: 62ch; margin: 0 0 16px; color: var(--ink-700); font-size: 1rem; line-height: 1.65; }
+
+.notice { margin: 0 0 24px; padding: 20px 24px; border-radius: var(--r-md); background: var(--teal-100); color: var(--ink-900); }
+
+/* ---------- Closing app panel: the one dark moment above the footer ----- */
+
+.app-cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(36px, 6vw, 80px);
+  border-radius: var(--r-xl);
+  background: radial-gradient(60% 80% at 92% 100%, rgba(43, 181, 166, .26), transparent 70%), radial-gradient(40% 50% at 0% 0%, rgba(242, 165, 65, .1), transparent 70%), linear-gradient(160deg, #0C1A24, #10222C);
+  color: var(--on-night);
+  --focus: var(--on-night);
+}
+/* CSS-only product shot: the same real screenshot the homepage uses (served from /img) */
+.app-cta::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 11%;
+  right: clamp(40px, 8vw, 120px);
+  width: clamp(200px, 21vw, 290px);
+  aspect-ratio: 1206 / 2622;
+  border-radius: 14.5% / 6.67%;
+  background: #0d1a3a url("/img/map-manhattan-zoom-640.webp") center / cover no-repeat;
+  box-shadow: 0 0 0 clamp(6px, .65vw, 9px) #14171b, 0 0 0 clamp(7px, .72vw, 10px) rgba(255, 255, 255, .16), 0 44px 90px -32px rgba(0, 0, 0, .6);
+  transform: rotate(5deg);
+}
+.app-cta h2 { max-width: 12em; margin: 0 0 16px; color: var(--on-night); }
+.app-cta p { max-width: 34em; margin: 0; color: var(--on-night-soft); font-size: 1.125rem; line-height: 1.55; }
+.app-download p { max-width: none; }
+.app-cta .store-links { margin: 32px 0 14px; }
+.app-cta .store-link { background: var(--teal-500); color: var(--teal-ink); }
+.app-cta .store-link:hover { background: #4DC6B8; color: var(--teal-ink); }
+.cta-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; }
+.cta-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--on-night); font-weight: 600; text-decoration: none; }
+.cta-links a:hover { color: var(--teal-300); text-decoration: underline; text-underline-offset: 4px; }
+.app-cta .coffee-link { color: var(--amber-300); }
+.app-cta .coffee-link:hover { color: var(--amber-300); }
+.app-cta .coffee-link > span:first-child { display: none; }
+
+/* (the footer's own download band is hidden in shell.css; the panel above is the page's CTA) */
+.seo-page .site-footer { padding-top: 80px; }
+
+/* ---------- Report table (California restroom report) ------------------- */
+
+.report-findings { display: grid; gap: .7rem; margin: 0; padding-left: 1.2rem; line-height: 1.55; }
+/* The table is wider than a phone, so the wrapper scrolls sideways. The two edge shadows
+   (background-attachment: scroll) are covered by two card-coloured fades that move with the
+   content (local), so a soft shadow shows only on the side that still has columns hidden. */
+.report-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--r-md);
+  background:
+    linear-gradient(to right, var(--card) 30%, rgba(236, 230, 219, 0)) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--card) 30%, rgba(236, 230, 219, 0)) right center / 40px 100% no-repeat local,
+    linear-gradient(to right, rgba(42, 39, 35, .24), rgba(42, 39, 35, 0)) left center / 16px 100% no-repeat scroll,
+    linear-gradient(to left, rgba(42, 39, 35, .24), rgba(42, 39, 35, 0)) right center / 16px 100% no-repeat scroll,
+    var(--card);
+}
+.report-table-wrap + .muted { margin-top: 16px; }
+.report-table { width: 100%; border-collapse: collapse; font-size: .95rem; font-variant-numeric: lining-nums tabular-nums; }
+.report-table th, .report-table td { padding: .8rem 1.1rem; border-bottom: 1px solid var(--hairline); text-align: right; }
+.report-table th[scope="row"], .report-table thead th:first-child { text-align: left; font-weight: 600; }
+.report-table tbody tr:last-child th, .report-table tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 480px) {
+  .report-table { font-size: .875rem; }
+  .report-table th, .report-table td { padding: .65rem .6rem; }
+  .report-table th[scope="row"], .report-table thead th:first-child { white-space: nowrap; }
+  .report-table thead th { font-size: .75rem; line-height: 1.25; vertical-align: bottom; }
+}
+/* message pages: 404, "Search not found", "Toilet not found", 503 (website.ts message()) */
+.message-page { padding-top: clamp(48px, 8vw, 112px); padding-bottom: clamp(72px, 10vw, 140px); }
+.message-page h1 { max-width: 14em; margin: 0 0 20px; font-size: clamp(2.5rem, 1.4rem + 4.4vw, 4.5rem); line-height: 1; letter-spacing: -.02em; }
+.message-page p { max-width: 32em; margin: 0 0 28px; color: var(--ink-700); font-size: clamp(1.125rem, 1rem + .5vw, 1.375rem); line-height: 1.5; }
+.message-page a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: var(--r-pill); background: var(--ink-900); color: var(--canvas); font-weight: 600; text-decoration: none; transition: background-color .15s linear; }
+.message-page a:hover { background: #46413A; color: var(--canvas); }
+
+/* ---------- Mobile quick actions ---------------------------------------- */
+
+.mobile-actions { display: none; }
+
+@media (max-width: 960px) {
+  .app-cta::after { display: none; }
+  section[aria-labelledby="results-title"], main > section:has(> .toilet-card) { grid-template-columns: minmax(0, 1fr); }
+  .data-note { grid-template-columns: minmax(0, 1fr); }
+  .data-note h2 { grid-row: auto; margin-bottom: 20px; }
+  .data-note p { grid-column: 1; }
+}
+
+@media (max-width: 640px) {
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats div { padding: 24px 16px 22px; }
+  .stats div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .stats div:nth-child(n + 3) { border-top: 1px solid var(--hairline); }
+  .link-grid { grid-template-columns: minmax(0, 1fr); }
+  .section-title { flex-wrap: wrap; gap: 12px; }
+  .section-title .button { min-height: 48px; }
+  .card-top { display: block; }
+  .card-top > span { display: block; margin-top: 8px; }
+  .card-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .card-actions a { min-height: 48px; padding: 0 10px; text-align: center; line-height: 1.3; }
+  .app-cta { border-radius: var(--r-lg); }
+  .app-cta .store-links { flex-direction: column; }
+  .app-cta .store-link { width: 100%; }
+  #seo-map { height: 320px; }
+  #seo-map .leaflet-control-zoom a { width: 44px; height: 44px; line-height: 44px; }
+  #seo-map .leaflet-popup-content a { display: inline-flex; align-items: center; min-height: 44px; }
+  #seo-map .leaflet-popup-close-button { width: 44px; height: 44px; line-height: 44px; }
+  #seo-map .leaflet-popup-content { margin-right: 40px; }
+
+  /* the fixed bottom action bar (about 80px) must not hide a keyboard-focused control */
+  html:has(body.has-mobile-actions) { scroll-padding-bottom: calc(var(--consent-h, 0px) + 88px + env(safe-area-inset-bottom)); }
+  .has-mobile-actions .site-header .site-button { display: none; }
+  .has-mobile-actions .site-footer { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+  .mobile-actions {
+    position: fixed;
+    z-index: 1100;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 10px;
+    padding: 10px max(16px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    border-top: 1px solid var(--hairline);
+    background: rgba(244, 241, 236, .9);
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+    backdrop-filter: blur(20px) saturate(1.4);
+  }
+  .mobile-actions a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border: 1.5px solid var(--ink-900); border-radius: var(--r-pill); color: var(--ink-900); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+  .mobile-actions a.button { background: var(--ink-900); color: var(--canvas); }
+}
+
+/* ---------- Leaflet (loaded on demand by seo.js) ------------------------- */
+
+#seo-map.leaflet-container { font-family: var(--font-body); background: var(--night-900); }
+/* the stock marker, tinted from Leaflet blue to the site teal (same filter as the web map) */
+#seo-map .leaflet-marker-icon { filter: hue-rotate(-40deg) saturate(.85) brightness(1.1); }
+#seo-map .leaflet-popup-content-wrapper { border-radius: var(--r-sm); color: var(--ink-900); box-shadow: 0 14px 36px -14px rgba(20, 32, 30, .5); }
+#seo-map .leaflet-popup-content { margin: 14px 18px; font-size: .9375rem; line-height: 1.4; }
+#seo-map .leaflet-popup-content a { color: var(--teal-700); font-weight: 600; }
+/* the map box has a rounded corner and overflow hidden; inset the credit so the curve never cuts it */
+#seo-map .leaflet-control-attribution { margin: 0 16px 12px 0; padding: 2px 8px; border-radius: 8px; font-size: .6875rem; }
+#seo-map .leaflet-control-attribution a { color: var(--teal-700); }
+
+/* ---------- Reduced motion ---------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .link-grid a:hover, .app-cta a:hover { transform: none; }
+}

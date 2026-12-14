@@ -1,0 +1,40 @@
+{
+	"name": "loocation-backend",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"test:run": "vitest run && npm run test:seo-client && npm run test:seo-audit && npm run test:hours-source",
+		"test:seo-client": "node --test scripts/seo/client-check.mjs",
+		"test:seo-audit": "node --test scripts/seo/audit-check.mjs",
+		"typecheck": "tsc --noEmit",
+		"web:dev": "wrangler dev --config ../wrangler.jsonc --persist-to .wrangler/seo-dev",
+		"web:build": "wrangler deploy --config ../wrangler.jsonc --env= --dry-run",
+		"web:sync": "node scripts/web/sync-shell.mjs",
+		"cf-typegen": "wrangler types",
+		"preflight:opening-hours": "node scripts/opening-hours-preflight.mjs",
+		"test:hours-source": "node --test scripts/toilet-import/source-weekly-hours-check.mjs"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.12.4",
+		"@cloudflare/workers-types": "^4.20260228.0",
+		"@types/bcryptjs": "^2.4.6",
+		"@types/node": "^25.3.0",
+		"esbuild": "0.27.3",
+		"geo-tz": "8.1.9",
+		"typescript": "^5.5.2",
+		"vitest": "~3.2.0",
+		"wrangler": "^4.67.0"
+	},
+	"dependencies": {
+		"@anthropic-ai/sdk": "^0.133.0",
+		"@hono/zod-validator": "^0.7.6",
+		"bcryptjs": "^3.0.3",
+		"hono": "^4.13.17",
+		"jose": "^6.1.3",
+		"zod": "^3.25.76"
+	}
+}
