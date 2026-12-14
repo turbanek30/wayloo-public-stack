@@ -1,0 +1,31 @@
+# Secrets and local configuration — never commit these
+.env
+.env.*
+.dev.vars
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+android/local.properties
+android/app/google-services.json
+ios/urinoMAPA/Configuration/Secrets.swift
+ios/**/GoogleService-Info.plist
+
+# Build output and dependencies
+node_modules/
+.wrangler/
+android/.gradle/
+android/build/
+android/app/build/
+android/.kotlin/
+android/.idea/
+ios/build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

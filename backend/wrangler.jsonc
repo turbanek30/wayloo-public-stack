@@ -23,7 +23,7 @@
 		{
 			"binding": "DB",
 			"database_name": "urinomapa-db",
-			"database_id": "3888293e-5045-4f02-ade4-4eb892847623"
+			"database_id": "<your-production-d1-database-id>"
 		}
 	],
 	"vars": {
@@ -89,7 +89,7 @@
 				{
 					"binding": "DB",
 					"database_name": "urinomapa-db-staging",
-					"database_id": "bd9f7ab9-7cbb-45bd-9931-b43e4a8bffde"
+					"database_id": "<your-staging-d1-database-id>"
 				}
 			],
 			"vars": {

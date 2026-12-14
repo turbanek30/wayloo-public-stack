@@ -3,20 +3,8 @@
 	"version": "0.0.0",
 	"private": true,
 	"scripts": {
-		"deploy": "wrangler deploy",
-		"dev": "wrangler dev",
-		"start": "wrangler dev",
-		"test": "vitest",
-		"test:run": "vitest run && npm run test:seo-client && npm run test:seo-audit && npm run test:hours-source",
-		"test:seo-client": "node --test scripts/seo/client-check.mjs",
-		"test:seo-audit": "node --test scripts/seo/audit-check.mjs",
-		"typecheck": "tsc --noEmit",
-		"web:dev": "wrangler dev --config ../wrangler.jsonc --persist-to .wrangler/seo-dev",
-		"web:build": "wrangler deploy --config ../wrangler.jsonc --env= --dry-run",
-		"web:sync": "node scripts/web/sync-shell.mjs",
-		"cf-typegen": "wrangler types",
-		"preflight:opening-hours": "node scripts/opening-hours-preflight.mjs",
-		"test:hours-source": "node --test scripts/toilet-import/source-weekly-hours-check.mjs"
+		"test": "vitest run",
+		"typecheck": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-pool-workers": "^0.12.4",
